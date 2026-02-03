@@ -1,0 +1,13 @@
+# EP-133 Keycap Generator - Pure Python STL Generation
+# No Blender required!
+
+numpy>=1.24.0
+numpy-stl>=3.0.0
+trimesh>=4.0.0
+shapely>=2.0.0
+freetype-py>=2.4.0
+scipy>=1.11.0
+triangle>=20230923
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.6
