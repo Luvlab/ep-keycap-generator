@@ -176,7 +176,7 @@ def save_stl(mesh: trimesh.Trimesh, filepath: str):
 if __name__ == "__main__":
     import os
 
-    PROJECT_DIR = "/Users/gordoncyrus/Documents/RIDDIM N' TING/EP SERIES 3D PRINTS/teenage-engineering-ep-133-ko-ii-ep-1320-medieval-ep-40-riddim-keycap-model_files"
+    PROJECT_DIR = "/Users/gordoncyrus/Documents/RIDDIM N' TING/EP SERIES 3D PRINTS/EP-CUSTOM"
     FONT_PATH = os.path.join(PROJECT_DIR, "digitalix.ttf")
 
     # Test with character "5"
