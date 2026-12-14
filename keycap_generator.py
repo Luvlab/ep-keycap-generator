@@ -13,10 +13,10 @@ from font_to_mesh import text_to_mesh, load_stl, save_stl
 
 
 # ============ CONFIGURATION ============
-PROJECT_DIR = "/Users/gordoncyrus/Documents/RIDDIM N' TING/EP SERIES 3D PRINTS/teenage-engineering-ep-133-ko-ii-ep-1320-medieval-ep-40-riddim-keycap-model_files"
+PROJECT_DIR = "/Users/gordoncyrus/Documents/RIDDIM N' TING/EP SERIES 3D PRINTS/EP-CUSTOM"
 BASE_STL_PATH = os.path.join(PROJECT_DIR, "ep133_keycap.stl")
 FONT_PATH = os.path.join(PROJECT_DIR, "digitalix.ttf")
-OUTPUT_DIR = os.path.join(PROJECT_DIR, "keycap-generator", "output")
+OUTPUT_DIR = os.path.join(PROJECT_DIR, "keycaps_output")
 
 ENGRAVE_DEPTH = 0.8   # mm into the keycap
 TEXT_SIZE = 10.0      # mm
